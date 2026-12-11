@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uttamkoirala.com.np/sitemap.xml
