@@ -17,6 +17,10 @@
       "destination": { "service": "backend" }
     },
     {
+      "source": "/projects/(.*)",
+      "destination": { "service": "frontend", "path": "/index.html" }
+    },
+    {
       "source": "/(.*)",
       "destination": { "service": "frontend" }
     }
